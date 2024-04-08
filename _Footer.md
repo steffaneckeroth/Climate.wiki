@@ -1,0 +1,16 @@
+Frontend:
+- [ ] 
+- [ ] 
+- [ ] 
+
+Backend:
+- [ ] 
+- [ ] 
+
+Database:
+- [ ] 
+- [ ] 
+
+Andet: 
+- [ ] 
+- [ ] 
